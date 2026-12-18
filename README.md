@@ -1,6 +1,6 @@
 # Overview
 
-This short repository's main goal is to record my complete compliance with SCAP (Security Content Automation Protocol) through images, and a recording inside the simulated environment that indicates non-repudiation.
+This short repository's main goal is to record my complete compliance with the Windows 10 Security Technical Implementation Guide using SCAP. (Security Content Automation Protocol) This is reflected through through images, and a recording inside the simulated environment proving non-repudiation.
 
 Initial scans were performed using the SCC (SCAP Compliance Checker) application [downloaded from Cyber Mil](https://www.cyber.mil/stigs/downloads/). It's also where I found my STIG files used in the STIG Checklist for an organized approach to compliance. <br /> <br />
 
@@ -17,7 +17,7 @@ Initial scans were performed using the SCC (SCAP Compliance Checker) application
 
 # Short Recording
 
-This video shows an **implemented control**, **restrictions** preventing an implementation, and 2 scans performed **Before** & **After** the changes.
+This video shows an **implemented control/configuration**, **restrictions** preventing an implementation, and 2 scans performed **Before** & **After** the changes.
 
 https://github.com/user-attachments/assets/34c9b256-2ef8-4b3d-9807-79f4e579d47a
 
